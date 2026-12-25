@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="OpenFlightSim">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b4fc4"/>
+      <stop offset="1" stop-color="#45b4ff"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff9d3c"/>
+      <stop offset="1" stop-color="#d9541e"/>
+    </linearGradient>
+    <clipPath id="tile"><rect width="256" height="256" rx="56"/></clipPath>
+  </defs>
+  <!-- Attitude indicator: banked horizon -->
+  <g clip-path="url(#tile)">
+    <rect width="256" height="256" fill="url(#sky)"/>
+    <g transform="rotate(-18 128 160)">
+      <rect x="-80" y="160" width="416" height="220" fill="url(#ground)"/>
+      <rect x="-80" y="155" width="416" height="10" fill="#fff"/>
+    </g>
+  </g>
+  <!-- Aircraft, climbing to the upper right -->
+  <path transform="translate(128 128) rotate(42)" fill="#fff" stroke="#0a2a5e" stroke-width="9" stroke-linejoin="round" paint-order="stroke"
+    d="M0-98C9-98 14-82 14-66V-30L92 22V42L14 20V58L38 78V92L0 82L-38 92V78L-14 58V20L-92 42V22L-14-30V-66C-14-82-9-98 0-98Z"/>
+</svg>
